@@ -1,0 +1,40 @@
+# -*- coding: utf-8 -*-
+"""
+Created on Sat Nov 28 11:06:11 2026
+
+@author: gstre
+"""
+import pandas as pd
+def Stress(Area_mm2, Force_N): return Area_mm2/Force_N
+def Factor_Of_Safety(Yield_Strength,Stress): return Yield_Strength/Stress
+def Ranking_Metric(FoS,Mass_Kg): return FoS / Mass_Kg
+def Proper_Greetings(Min_FoS, Max_Mass, Max_Cost):
+    FoS=input(f"Please enter a double for Minimum FoS (Default is: {Min_FoS}): ")
+    Mass=input(f"Please enter a double for Max Mass (Default is: {Max_Mass} kg): ")
+    Cost=input(f"Please enter an integer for Max Cost (Default is: {Max_Cost}): ")
+    try:
+        if(float(FoS) < Min_FoS):
+            FoS = Min_FoS
+    except:
+        print(f"You entered an invalid number:{FoS} It will be {Min_FoS} to allow for it run.")
+        FoS = Min_FoS
+    try:
+        if(float(Mass) < 0):
+            Mass = Max_Mass
+    except:
+        print(f"You entered an invalid number:{Mass} It will be {Max_Mass} in order to allow for it run.")
+        Mass = Max_Mass
+    try:
+        if(float(Cost) < 0):
+            Cost = Max_Cost
+    except:
+        print(f"You entered an invalid number:{Cost} It will be {Max_Cost} in order to allow for it run.")
+        Cost = Max_Cost
+   
+    return FoS, Cost, Mass
+def Cleaning_Values(Input):
+    try:
+        Input.sort_values("Design", axis=0, ascending=True, inplace=True, na_position='first')
+        
+    except:
+        return
