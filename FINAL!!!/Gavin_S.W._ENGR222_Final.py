@@ -20,4 +20,4 @@ Max_Cost = 60
 project_dir = P.cwd()
 Inputs = load_cases(project_dir)
 #%%Cleaning Up the inpts
-Cleaning_Values(Inputs)
+Inputs = Cleaning_Values(Inputs,Mass_Kg,Max_Cost)
