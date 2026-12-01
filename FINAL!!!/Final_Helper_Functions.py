@@ -6,9 +6,10 @@ Created on Sat Nov 28 11:06:11 2026
 """
 import pandas as pd
 #%%
-def Stress(Area_mm2, Force_N): return Area_mm2/Force_N
+def Stress(Area_mm2, Force_N): return Force_N/Area_mm2
 def Factor_Of_Safety(Yield_Strength,Stress): return Yield_Strength/Stress
 def Ranking_Metric(FoS,Mass_Kg): return FoS / Mass_Kg
+#%%
 def Proper_Greetings(Min_FoS, Max_Mass, Max_Cost):
     FoS=input(f"Please enter a double for Minimum FoS (Default is: {Min_FoS}): ")
     Mass=input(f"Please enter a double for Max Mass (Default is: {Max_Mass} kg): ")
@@ -33,7 +34,6 @@ def Proper_Greetings(Min_FoS, Max_Mass, Max_Cost):
         Cost = Max_Cost
    
     return FoS, Cost, Mass
-#%%
 def Cleaning_Values(Input,Mass_Kg,Max_Cost):
     try:
         Input.dropna()

@@ -11,8 +11,8 @@ def load_cases(project_dir):
     data_file = project_dir / "bracket_designs_FINAL.csv"
     return pd.read_csv(data_file)
 
-def save_results(df, project_dir):
+def save_results(df, project_dir,name):
     results_dir = project_dir / "results"
     results_dir.mkdir(exist_ok=True)
-    output_file = results_dir / "results.csv"
+    output_file = results_dir / f"{name}.csv"
     df.to_csv(output_file, index=False)
