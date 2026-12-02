@@ -1,12 +1,12 @@
-The following had the best Rank and was in the price range. Rank being determined by it's Factor of safety and Mass. Thusly: K is the best candidate. The FoS is the Stress of something on it how much stress before it yields, and this one is the best as it's FoS is the within parameters and within budget. Th following table is it's Stats: index               10
-Design               K
-Material      Aluminum
-Area_mm2            80
-Mass_kg            3.0
-Force_N           9000
-Yield_MPa          276
-Cost_USD            45
-Stress_MPa       112.5
-FoS           2.453333
-Rank          0.817778
-Name: 3, dtype: object
+The following had the best Rank and was in the price range. Rank being determined by it's Factor of safety and Mass. Thusly: C is the best candidate. The FoS is the Stress of something on it how much stress before it yields, and this one is the best as it's FoS is the within parameters and within budget. Th following table is it's Stats: index                 2
+Design                C
+Material       Aluminum
+Area_mm2             75
+Mass_kg             2.9
+Force_N            7000
+Yield_MPa           276
+Cost_USD             42
+Stress_MPa    93.333333
+FoS            2.957143
+Rank           1.019704
+Name: 0, dtype: object
