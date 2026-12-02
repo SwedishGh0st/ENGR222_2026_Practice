@@ -7,8 +7,8 @@ Created on Wed Oct  7 08:37:09 2026
 from pathlib import Path
 import pandas as pd
 
-def load_cases(project_dir):
-    data_file = project_dir / "bracket_designs_FINAL.csv"
+def load_cases(project_dir,word):
+    data_file = f'{project_dir}/{word}.csv'
     return pd.read_csv(data_file)
 
 def save_results(df, project_dir,name):
