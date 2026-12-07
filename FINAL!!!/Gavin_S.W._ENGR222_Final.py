@@ -16,7 +16,7 @@ Mass_Kg = 4.0
 Max_Cost = 60
 bread = Bread()
 bread.time()
-# Min_FoS, Mass_Kg, Max_Cost = Proper_Greetings(Min_FoS,Mass_Kg,Max_Cost)
+Min_FoS, Mass_Kg, Max_Cost = Proper_Greetings(Min_FoS,Mass_Kg,Max_Cost)
 #%% dictionary
 project_dir = P.cwd()
 Inputs = load_cases(project_dir, 'Resources\\bracket_designs_FINAL')
@@ -36,7 +36,7 @@ plt.xlabel("Mass in Kg")
 plt.ylabel("Factor of Safety")
 plt.axhline(Min_FoS)
 plt.show()
-plt.savefig("results/final_figure_1.png")
+plt.savefig("figures/final_figure_1.png")
 print(f"The following had the best Rank and was in the price range. Rank being determined by it's Factor of safety and Mass. Thusly: {Cleaned['Design'].iloc[0]} is the best candidate.")
 with (project_dir/"results"/'Summary.txt').open('w') as file:
     file.write(f"The following had the best Rank and was in the price range. Rank being determined by it's Factor of safety and Mass. Thusly: {Cleaned['Design'].iloc[0]} is the best candidate. The FoS is the Stress of something on it how much stress before it yields, and this one is the best as it's FoS is the within parameters and within budget. The following table is it's Stats: {Cleaned.iloc[0]}")
@@ -46,7 +46,4 @@ plt.title("Rankings")
 plt.xlabel("Designs")
 plt.ylabel('Rank')
 plt.show()
-plt.savefig("results/final_figure_2.png")
-
-#Create Figure 1: Mass [kg] vs Factor of Safety scatter plot with the FoS = 2.0 requirement shown.
-#Create Figure 2: Safety_per_kg bar chart for feasible designs, ordered from best to worst.
+plt.savefig("figures/final_figure_2.png")
